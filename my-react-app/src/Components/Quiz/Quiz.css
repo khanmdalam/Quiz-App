@@ -1,0 +1,246 @@
+/* .container{
+  width: 640px;
+  margin: auto;
+  margin-top: 150px;
+  background: white;
+  color: #262626;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: 10px;
+  padding:  40px 50px;
+}
+.container hr{
+    height: 2px;
+    border: none;
+    background:  #707070;
+    
+}
+.container h2{
+    font-size:27px;
+    font-size: 500;
+}
+.container ul li{
+    display:  flex;
+    align-items:  center;
+    height:  70px;
+    padding-left: 15px;
+    border:  1px solid #676767;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.container button{
+    margin: auto;
+    width: 250px;
+    height: 65px;
+    background: #553f9a;
+    color: #ffff;
+    font-size: 25px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+
+}
+.container .index{
+    margin:  auto;
+    font-size: 18px;
+} */
+
+
+
+
+/* new code  */
+/* .container {
+  width: 640px;
+  margin: auto;
+  margin-top: 150px;
+  background: white;
+  color: #262626;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: 10px;
+  padding: 40px 50px;
+}
+
+.container hr {
+  height: 2px;
+  border: none;
+  background: #707070;
+}
+
+.container h2 {
+  font-size: 27px;
+  font-weight: 500;
+}
+
+
+.container ul li {
+  display: flex;
+  align-items: center;
+  height: 70px;
+  padding-left: 15px;
+  border: 1px solid #676767;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 20px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+
+.container ul li:hover {
+  background: #f3f0ff;
+  border-color: #553f9a;
+  transform: scale(1.03);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+.container ul li:active {
+  transform: scale(0.97);
+}
+
+
+.correct {
+  background: #b0ffb0 !important;
+  border-color: green !important;
+  transform: scale(1.05);
+  color: black;
+}
+
+
+.wrong {
+  background: #ffb3b3 !important;
+  border-color: red !important;
+  transform: scale(1.05);
+  color: black;
+}
+
+
+.container button {
+  margin: auto;
+  width: 250px;
+  height: 65px;
+  background: #553f9a;
+  color: #fff;
+  font-size: 25px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.container button:hover {
+  background: #462d8a;
+  transform: scale(1.05);
+}
+
+.container button:active {
+  transform: scale(0.95);
+}
+
+.container .index {
+  margin: auto;
+  font-size: 18px;
+} */
+
+
+
+/* second new code */
+
+
+.container {
+  width: 640px;
+  margin: auto;
+  margin-top: 150px;
+  background: white;
+  color: #262626;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: 10px;
+  padding: 40px 50px;
+}
+
+/* Line */
+.container hr {
+  height: 2px;
+  border: none;
+  background: #707070;
+}
+
+/* Question */
+.container h2 {
+  font-size: 27px;
+  font-weight: 500;
+}
+
+/* Options */
+.container ul li {
+  display: flex;
+  align-items: center;
+  height: 70px;
+  padding-left: 15px;
+  border: 1px solid #676767;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* 😍 Hover Effect for Options */
+.container ul li:hover {
+  background: #e4e8ff; /* light blue highlight */
+  transform: scale(1.02);
+}
+
+/* Correct Answer */
+.correct {
+  background: #d4edda !important;
+  border-color: #28a745 !important;
+  color: #155724 !important;
+}
+
+/* Wrong Answer */
+.wrong {
+  background: #f8d7da !important;
+  border-color: #dc3545 !important;
+  color: #721c24 !important;
+}
+
+/* Next Button */
+.container button {
+  margin: auto;
+  width: 250px;
+  height: 65px;
+  background: #553f9a;
+  color: #fff;
+  font-size: 25px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover effect for button */
+.container button:hover {
+  background: #432f7f;
+  transform: scale(1.05);
+}
+
+/* Index */
+.container .index {
+  margin: auto;
+  font-size: 18px;
+}
+
+
+
+
+
